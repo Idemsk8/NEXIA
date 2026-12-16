@@ -8,6 +8,7 @@
   },
   "dependencies": {
     "express": "^4.21.2",
-    "ejs": "^3.1.10"
+    "ejs": "^3.1.10",
+    "ejs-locals": "^1.0.2"
   }
 }
