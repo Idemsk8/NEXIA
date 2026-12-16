@@ -10,6 +10,7 @@
     "express": "^4.21.2",
     "ejs": "^3.1.10",
     "ejs-locals": "^1.0.2",
-    "mongodb": "^6.12.0"
+    "mongodb": "^6.12.0",
+    "mongoose": "^8.9.0"
   }
 }
