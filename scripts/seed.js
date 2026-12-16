@@ -1,0 +1,1 @@
+const mongoose=require('mongoose'); const Item=require('../models/item'); async function run(){try{await mongoose.connect(require('../config/db')); for(const item of require('../data/items.json')) await Item.updateOne({slug:item.slug},{$set:item},{upsert:true}); console.log('Seed OK');}finally{await mongoose.disconnect()}} run().catch(e=>{console.error(e);process.exitCode=1});
