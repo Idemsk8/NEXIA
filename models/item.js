@@ -1,0 +1,1 @@
+const mongoose=require('mongoose'); const schema=new mongoose.Schema({slug:{type:String,required:true,unique:true},name:{type:String,required:true},category:String,description:String}); module.exports=mongoose.model('Item',schema);
