@@ -1,1 +1,1 @@
-const router=require('express').Router(); router.get('/register',(req,res)=>res.render('auth',{title:'Регистрация',action:'register',error:''})); module.exports=router;
+const router=require('express').Router(); router.get('/register',(req,res)=>res.render('auth',{title:'Регистрация',action:'register',error:''})); router.post('/register',(req,res)=>res.type('text').send(String(req.body.username||''))); module.exports=router;
