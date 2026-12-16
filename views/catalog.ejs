@@ -1,2 +1,1 @@
-<% layout('layout') -%>
-<h1><%= title %></h1><% items.forEach(item=>{ %><p><%= item.name %></p><% }) %>
+<% layout('layout') -%><h1><%= title %></h1><% items.forEach(item=>{ %><p><a href='/catalog/<%= item.slug %>'><%= item.name %></a></p><% }) %>
