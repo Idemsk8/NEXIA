@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "n100",
+    "name": "Nexia N100",
+    "category": "cars",
+    "description": "Первое поколение Nexia."
+  },
+  {
+    "slug": "n150",
+    "name": "Nexia N150",
+    "category": "cars",
+    "description": "Обновлённая версия Nexia."
+  },
+  {
+    "slug": "a15",
+    "name": "A15SMS",
+    "category": "engines",
+    "description": "Бензиновый двигатель 1,5 л."
+  },
+  {
+    "slug": "f16",
+    "name": "F16D3",
+    "category": "engines",
+    "description": "Бензиновый двигатель 1,6 л."
+  },
+  {
+    "slug": "lights",
+    "name": "Оптика",
+    "category": "tuning",
+    "description": "Выбор сертифицированной оптики и правильная регулировка света."
+  },
+  {
+    "slug": "wheels",
+    "name": "Диски и подвеска",
+    "category": "tuning",
+    "description": "Подбор совместимых размеров и проверка геометрии подвески."
+  },
+  {
+    "slug": "interior",
+    "name": "Салон",
+    "category": "tuning",
+    "description": "Обновление отделки и мультимедиа без нарушения работы систем безопасности."
+  },
+  {
+    "slug": "engine",
+    "name": "Двигатель",
+    "category": "tuning",
+    "description": "Диагностика и профессиональная настройка двигателя."
+  },
+  {
+    "slug": "body",
+    "name": "Внешний стиль",
+    "category": "tuning",
+    "description": "Обвесы и декоративные элементы с надёжным креплением."
+  },
+  {
+    "slug": "audio",
+    "name": "Автозвук",
+    "category": "tuning",
+    "description": "Подбор акустики и безопасная прокладка проводки."
+  },
+  {
+    "slug": "filter",
+    "name": "Масляный фильтр",
+    "category": "parts",
+    "description": "Подбирается по двигателю и VIN."
+  },
+  {
+    "slug": "service",
+    "name": "Плановое ТО",
+    "category": "articles",
+    "description": "Проверка жидкостей, тормозов и шин по регламенту."
+  }
+]
