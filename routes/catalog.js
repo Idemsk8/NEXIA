@@ -1,1 +1,1 @@
-const router=require('express').Router(); router.get('/',(req,res)=>res.render('catalog',{title:'Каталог',items:[]})); module.exports=router;
+const router=require('express').Router(); router.get('/',(req,res)=>res.render('catalog',{title:'Каталог',items:[]})); router.get('/:slug',(req,res)=>res.type('text').send(req.params.slug)); module.exports=router;
