@@ -1,1 +1,1 @@
-const express=require('express'); const app=express(); app.get('/',(req,res)=>res.send('NEXIA CLUB')); app.listen(3000);
+const express=require('express'); const app=express(); app.use(express.urlencoded({extended:true})); app.get('/',(req,res)=>res.send('<form method=post><input name=text><button>Отправить</button></form>')); app.post('/',(req,res)=>res.type('text').send(req.body.text||'')); app.listen(3000);
